@@ -1,0 +1,11 @@
+{
+  "name": "sitemap-generator-api",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "^1.7.3",
+    "cheerio": "^1.0.0-rc.12"
+  }
+}
